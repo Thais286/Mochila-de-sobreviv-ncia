@@ -1,0 +1,1 @@
+trabalho de listas ordenadas do segundo semestre da faculdade Estácio de Sá. O objetivo do código é listar os itens de uma mochila de sobrevivência inspirada no jogo free fire,no código tem o nome do item ,tipo e quantidade ,dentro da mochila se encontra itens para autodefesa e sobrevivência no jogo.
